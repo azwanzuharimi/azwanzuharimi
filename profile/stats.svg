@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Azwan Zuharimi's GitHub Stats, Rank: B+</title>
-        <desc id="descId">Total Commits  : 1507, Total PRs: 371, Total PRs Merged: 349, Total PRs Reviewed: 38, Total Issues: 42, Contributed to (last year): 23</desc>
+        <desc id="descId">Total Commits  : 1508, Total PRs: 372, Total PRs Merged: 350, Total PRs Reviewed: 38, Total Issues: 42, Contributed to (last year): 23</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 107.58887117121678;
+        stroke-dashoffset: 107.57360805854825;
       }
     }
   
@@ -177,7 +177,7 @@
         x="219.01"
         y="12.5"
         data-testid="prs"
-      >371</text>
+      >372</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
@@ -192,7 +192,7 @@
         x="219.01"
         y="12.5"
         data-testid="prs_merged"
-      >349</text>
+      >350</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
